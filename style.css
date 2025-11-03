@@ -1,0 +1,354 @@
+@font-face {
+    font-family: 'ProximaNova';
+    src: url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    font-weight: 300 700;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    background: transparent;
+    color: #fff;
+    overflow: hidden;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.apartment-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.apartment-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.apartment-menu.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.full-width { width: 100%; }
+.full-height { height: 100%; }
+.copy-input { position: absolute; opacity: 0; pointer-events: none; }
+.font-renderer { position: absolute; opacity: 0; pointer-events: none; }
+
+.main-cover {
+    overflow: hidden;
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-container {
+    padding: 2.4074074074vh 0 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 60vh;
+    background: #1a1a1a;
+    overflow: hidden;
+    position: relative;
+    pointer-events: all;
+    border-radius: 1.1111111111vh;
+}
+
+.action-container__title {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.6666666667vh;
+    display: flex;
+    align-items: center;
+    padding-left: 2.7777777778vh;
+    width: 100%;
+    color: #fff;
+}
+
+.action-container__message {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    color: hsla(0, 0%, 98%, .5);
+    line-height: 2.2222222222vh;
+    text-align: left;
+    white-space: pre-wrap;
+    padding-left: 2.7777777778vh;
+    margin: 0;
+}
+
+.action.setvolume.custom { 
+    width: 100%; 
+    margin-top: 1.8518518519vh;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 2.7777777778vh;
+    gap: 0.5555555556vh;
+}
+
+.buttons-container__button-accept,
+.buttons-container__button-cancel {
+    text-align: center;
+    padding: 0.2777777778vh 0.9259259259vh;
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    width: 50%;
+    min-height: 4.4444444444vh;
+    color: #fff;
+    background: hsla(0, 0%, 100%, .08);
+    color: hsla(0, 0%, 100%, .5);
+    transition: .2s ease;
+    transition-property: color, background-color;
+    cursor: pointer;
+    border-radius: 0.5555555556vh;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.buttons-container__button-accept {
+    background: hsla(0, 0%, 100%, .08);
+    color: hsla(0, 0%, 100%, .5);
+}
+
+.buttons-container__button-accept:hover,
+.buttons-container__button-cancel:hover {
+    background: hsla(0, 0%, 98%, .5);
+    color: #f8f8f8;
+}
+
+.buttons-container__button-cancel {
+    background: hsla(0, 0%, 100%, .08);
+    color: hsla(0, 0%, 100%, .5);
+}
+
+.apartment-card .buy-button {
+    font-family: var(--IntegratedFont), sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    text-align: center;
+    padding: 0.2777777778vh 0.9259259259vh;
+    min-height: 4.4444444444vh;
+    color: #fff;
+    background: hsla(0, 0%, 100%, .08);
+    color: hsla(0, 0%, 23%, 0.5);
+    transition: .2s ease;
+    transition-property: color, background-color;
+    cursor: pointer;
+    border-radius: 0.5555555556vh;
+    border: none;
+    width: 100%;
+    margin-top: 1.1111111111vh;
+}
+
+.apartment-card .buy-button:hover {
+    background: hsla(0, 0%, 98%, .5);
+    color: #f8f8f8;
+}
+
+.close-block {
+    position: absolute;
+    top: 1.1111111111vh;
+    right: 1.1111111111vh;
+    width: 2.2222222222vh;
+    height: 2.2222222222vh;
+    border-radius: 0.5555555556vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsla(0, 0%, 100%, .08);
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.close-block:hover { 
+    background: hsla(0, 0%, 98%, .5);
+}
+
+@keyframes flyIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flyOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+}
+
+.apartment-menu {
+    animation: flyIn 0.35s ease-out;
+}
+
+.apartment-menu.hidden {
+    animation: flyOut 0.35s ease-in;
+}
+
+.apartment-card {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    width: 100%;
+    height: auto;
+    min-height: 4.4444444444vh;
+    color: #fbfbfb;
+    background: #212121;
+    border: 1px solid #2e2e2e;
+    padding: 1.4814814815vh;
+    margin-top: 2.962962963vh;
+    border-radius: 0.5555555556vh;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.apartment-card:hover {
+    background-color: #0d0d0d;
+}
+
+.apartment-card:last-child {
+    margin-bottom: 0;
+}
+
+.apartment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.apartment-title {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    color: #fff;
+    margin: 0 0 0.9259259259vh 0;
+}
+
+.apartment-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2777777778vh;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5555555556vh;
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2962962963vh;
+}
+
+.detail-label {
+    color: hsla(0, 0%, 98%, .5);
+    font-weight: 500;
+    min-width: 6.6666666667vh;
+}
+
+.detail-value {
+    color: #fbfbfb;
+    font-weight: 400;
+}
+
+.detail-value.price {
+    color: hsla(0, 0%, 98%, .5);
+    font-weight: 500;
+}
+
+.buy-btn {
+    font-family: 'ProximaNova', 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.4814814815vh;
+    text-align: center;
+    padding: 0.2777777778vh 0.9259259259vh;
+    min-height: 4.4444444444vh;
+    color: #fff;
+    background: hsla(0, 0%, 100%, .08);
+    color: hsla(0, 0%, 100%, .5);
+    transition: .2s ease;
+    transition-property: color, background-color;
+    cursor: pointer;
+    border-radius: 0.5555555556vh;
+    border: none;
+    width: 100%;
+    margin-top: 1.1111111111vh;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.buy-btn:hover {
+    background: #e81c5a;
+    color: #f8f8f8;
+}
